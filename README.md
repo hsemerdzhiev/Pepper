@@ -3,6 +3,10 @@
 This repository contains the local tooling for running Pepper-supported
 brainstorming sessions and analysing the resulting conversations.
 
+This repository contains the code developed for a Bachelor's thesis conducted
+as part of the [TU-Delft-CSE/Research-Project](https://github.com/TU-Delft-CSE/Research-Project)
+at [TU Delft](https://github.com/TU-Delft-CSE) (2025-2026).
+
 ## Repository Layout
 
 - `llm/infra/`: LM Studio bridge, live Deepgram input, Pepper TTS/ASR relay, and scripted test scenarios.
